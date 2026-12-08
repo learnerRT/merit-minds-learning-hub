@@ -1,0 +1,6 @@
+{
+  "name": "Merit & Minds Learning Academy",
+  "description": "Home visits, live online classes and NEET mentorship for SSC and CBSE students, Grades 1–12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
